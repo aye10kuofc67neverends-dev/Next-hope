@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Next Hope</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: linear-gradient(to bottom, #1a1a1a, #000);
+    color: white;
+}
+
+header {
+    padding: 20px;
+    text-align: center;
+    background: #111;
+    font-size: 28px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 15px;
+    background: #000;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #00ff88;
+}
+
+.hero {
+    height: 60vh;
+    background: url('https://images.unsplash.com/photo-1549298916-b41d501d3772') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.hero h1 {
+    font-size: 40px;
+    text-shadow: 2px 2px 10px black;
+}
+
+.products {
+    padding: 40px 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #111;
+    border-radius: 15px;
+    overflow: hidden;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card h3 {
+    margin: 15px 0;
+}
+
+.card p {
+    margin-bottom: 10px;
+    color: #00ff88;
+}
+
+.card button {
+    background: #00ff88;
+    border: none;
+    padding: 10px 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.card button:hover {
+    background: white;
+    color: black;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #111;
+    font-size: 14px;
+}
+
+@media(max-width: 600px){
+    .hero h1 {
+        font-size: 26px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    Next Hope
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Collection</a>
+    <a href="#">Contact</a>
+</nav>
+
+<section class="hero">
+    <h1>Step Into The Future</h1>
+</section>
+
+<section class="products">
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1608231387042-66d1773070a5">
+        <h3>Urban Runner</h3>
+        <p>$49</p>
+        <button>Order Now</button>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1528701800489-20be3c7b1e1c">
+        <h3>Street Motion</h3>
+        <p>$65</p>
+        <button>Order Now</button>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1511556820780-d912e42b4980">
+        <h3>Classic Edge</h3>
+        <p>$55</p>
+        <button>Order Now</button>
+    </div>
+
+</section>
+
+<footer>
+    © 2026 Next Hope | All Rights Reserved
+</footer>
+
+</body>
+</html>
